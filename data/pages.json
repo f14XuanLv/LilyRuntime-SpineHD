@@ -1,0 +1,752 @@
+{
+  "el_steam_build": "8834157",
+  "entries": [
+    {
+      "texture": "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0001_Lily/p0001_Lily.p0001_Lily-atlas",
+      "page": "p0001_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "1"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0002_Lily/Textures/p0002_Lily.p0002_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0002_Lily/p0002_Lily.p0002_Lily-atlas",
+      "page": "p0002_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "2",
+        "3",
+        "4"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0003_Lily/Textures/p0003_Lily.p0003_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0003_Lily/p0003_Lily.p0003_Lily-atlas",
+      "page": "p0003_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "5",
+        "6"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0004_Lily/Textures/p0004_Lily.p0004_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0004_Lily/p0004_Lily.p0004_Lily-atlas",
+      "page": "p0004_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "7",
+        "8"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0005_Lily/Textures/p0005_Lily.p0005_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0005_Lily/p0005_Lily.p0005_Lily-atlas",
+      "page": "p0005_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "9",
+        "10"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0006_Lily/Textures/p0006_Lily.p0006_Lily",
+      "atlas": "/Game/_Zenith/Characters/p0006_Lily/p0006_Lily.p0006_Lily-atlas",
+      "page": "p0006_Lily.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [
+        "11"
+      ],
+      "spirit_blueprint_references": [],
+      "role": "player",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight",
+      "atlas": "/Game/_Zenith/Characters/s2002_Knight/s2002_Knight.s2002_Knight-atlas",
+      "page": "s2002_Knight.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        512
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2002_Knight/BP_Companion_s2002.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2002_Knight/BP_s2002_Knight.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2012_Slime/Textures/s2012_Slime.s2012_slime",
+      "atlas": "/Game/_Zenith/Characters/s2012_Slime/s2012_Slime.s2012_Slime-atlas",
+      "page": "s2012_Slime.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        1024,
+        1024
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2012_Slime/BP_Companion_s2012.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2012_Slime/BP_s2012_Slime.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier",
+      "atlas": "/Game/_Zenith/Characters/s2022_Soldier/s2022_Soldier.s2022_Soldier-atlas",
+      "page": "s2022_Soldier.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        512
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2022_Soldier/BP_Companion_s2022.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2022_Soldier/BP_s2022_Soldier.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight",
+      "atlas": "/Game/_Zenith/Characters/s2032_BigKnight/s2032_Big_Knight.s2032_Big_Knight-atlas",
+      "page": "s2032_Big_Knight.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2032_BigKnight/BP_Companion_s2032.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2032_BigKnight/BP_s2032_BigKnight.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad",
+      "atlas": "/Game/_Zenith/Characters/s2052_Toad/s2052_Toad.s2052_Toad-atlas",
+      "page": "s2052_Toad.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        256
+      ],
+      "atlas_size": [
+        2048,
+        512
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2052_Toad/BP_Companion_s2052.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2052_Toad/BP_s2052_Toad.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic",
+      "atlas": "/Game/_Zenith/Characters/s2072_Mimic/s2072_Mimic.s2072_Mimic-atlas",
+      "page": "s2072_Mimic.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2072_Mimic/BP_Companion_s2072.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2072_Mimic/BP_s2072_Mimic.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog",
+      "atlas": "/Game/_Zenith/Characters/s2082_Dog/s2082_Dog.s2082_Dog-atlas",
+      "page": "s2082_Dog.png",
+      "page_index": 1,
+      "png": [
+        256,
+        1024
+      ],
+      "atlas_size": [
+        512,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2082_Dog/BP_Companion_s2082.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2082_Dog/BP_s2082_Dog.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest",
+      "atlas": "/Game/_Zenith/Characters/s2092_Priest/s2092_Priest.s2092_Priest-atlas",
+      "page": "s2092_Priest.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2092_Priest/BP_Companion_s2092.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2092_Priest/BP_s2092_Priest.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2102_Crow/Textures/s2102_Crow.s2102_Crow",
+      "atlas": "/Game/_Zenith/Characters/s2102_Crow/s2102_Crow.s2102_Crow-atlas",
+      "page": "s2102_Crow.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        1024,
+        1024
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2102_Crow/BP_Companion_s2102.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2102_Crow/BP_s2102_Crow.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork",
+      "atlas": "/Game/_Zenith/Characters/s2112_Ork/s2112_Ork.s2112_Ork-atlas",
+      "page": "s2112_Ork.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2112_Ork/BP_Companion_s2112.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2112_Ork/BP_s2112_Ork.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2",
+      "atlas": "/Game/_Zenith/Characters/s2112_Ork/s2112_Ork.s2112_Ork-atlas",
+      "page": "s2112_Ork2.png",
+      "page_index": 2,
+      "png": [
+        128,
+        1024
+      ],
+      "atlas_size": [
+        256,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2112_Ork/BP_Companion_s2112.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2112_Ork/BP_s2112_Ork.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus",
+      "atlas": "/Game/_Zenith/Characters/s2122_Fungus/s2122_Fungus.s2122_Fungus-atlas",
+      "page": "s2122_Fungus.png",
+      "page_index": 1,
+      "png": [
+        512,
+        1024
+      ],
+      "atlas_size": [
+        1024,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2122_Fungus/BP_Companion_s2122.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2122_Fungus/BP_s2122_Fungus.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake",
+      "atlas": "/Game/_Zenith/Characters/s2132_Mandrake/s2132_Mandrake.s2132_Mandrake-atlas",
+      "page": "s2132_Mandrake.png",
+      "page_index": 1,
+      "png": [
+        256,
+        1024
+      ],
+      "atlas_size": [
+        512,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2132_Mandrake/BP_Companion_s2132.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2132_Mandrake/BP_s2132_Mandrake.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider",
+      "atlas": "/Game/_Zenith/Characters/s2162_Spider/s2162_Spider.s2162_Spider-atlas",
+      "page": "s2162_Spider.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2162_Spider/BP_Companion_s2162.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2162_Spider/BP_s2162_Spider.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior",
+      "atlas": "/Game/_Zenith/Characters/s2172_Inferior/s2172_Inferior.s2172_Inferior-atlas",
+      "page": "s2172_Inferior.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        512
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2172_Inferior/BP_Companion_s2172.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2172_Inferior/BP_s2172_Inferior.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow",
+      "atlas": "/Game/_Zenith/Characters/s2182_Shadow/s2182_Shadow.s2182_Shadow-atlas",
+      "page": "s2182_Shadow.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2182_Shadow/BP_Companion_s2182.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2182_Shadow/BP_s2182_Shadow.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2192_Gargoyle/Textures/s2192_Gargoyle.s2192_Gargoyle",
+      "atlas": "/Game/_Zenith/Characters/s2192_Gargoyle/s2192_Gargoyle.s2192_Gargoyle-atlas",
+      "page": "s2192_Gargoyle.png",
+      "page_index": 1,
+      "png": [
+        2048,
+        2048
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2192_Gargoyle/BP_Companion_s2192.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2192_Gargoyle/BP_s2192_Gargoyle.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2232_Dragon/Textures/s2232_Dragon.s2232_Dragon",
+      "atlas": "/Game/_Zenith/Characters/s2232_Dragon/s2232_Dragon.s2232_Dragon-atlas",
+      "page": "s2232_Dragon.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        2048
+      ],
+      "atlas_size": [
+        1024,
+        2048
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s2232_Dragon/BP_Companion_s2232.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s2232_Dragon/BP_s2232_Dragon.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown",
+      "atlas": "/Game/_Zenith/Characters/s5000_Unknown/s5000_Unknown.s5000_Unknown-atlas",
+      "page": "s5000_Unknown.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5000_Unknown/BP_Companion_s5000.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5000_Unknown/BP_s5000_Event.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5000_Unknown/BP_s5000_Unknown.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5010_YoungerSister/Textures/s5010_Younger_Sister.s5010_Younger_Sister",
+      "atlas": "/Game/_Zenith/Characters/s5010_YoungerSister/s5010_Younger_Sister.s5010_Younger_Sister-atlas",
+      "page": "s5010_Younger_Sister.png",
+      "page_index": 1,
+      "png": [
+        2048,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5010_YoungerSister/BP_Companion_s5010.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5010_YoungerSister/BP_s5010_YoungerSister.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister",
+      "atlas": "/Game/_Zenith/Characters/s5020_OlderSister/s5020_Old_Sister.s5020_Old_Sister-atlas",
+      "page": "s5020_Old_Sister.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5020_OlderSister/BP_Companion_s5020.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5020_OlderSister/BP_s5020_OlderSister.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5021_OlderSister/Textures/s5021_Old_Sister.s5021_Old_Sister",
+      "atlas": "/Game/_Zenith/Characters/s5021_OlderSister/s5021_Old_Sister.s5021_Old_Sister-atlas",
+      "page": "s5021_Old_Sister.png",
+      "page_index": 1,
+      "png": [
+        2048,
+        2048
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "keep",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5021_OlderSister/BP_s5020_OlderSister.uasset"
+      ],
+      "role": "launched-ability",
+      "companion": false
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader",
+      "atlas": "/Game/_Zenith/Characters/s5030_Leader/s5030_Leader.s5030_Leader-atlas",
+      "page": "s5030_Leader.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5030_Leader/BP_Companion_s5030.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5030_Leader/BP_s5030_Leader.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch",
+      "atlas": "/Game/_Zenith/Characters/s5040_Witch/s5040_Witch.s5040_Witch-atlas",
+      "page": "s5040_Witch.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5040_Witch/BP_Companion_s5040.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5040_Witch/BP_s5040_Witch.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant",
+      "atlas": "/Game/_Zenith/Characters/s5050_Giant/s5050_Giant.s5050_Giant-atlas",
+      "page": "s5050_Giant.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5050_Giant/BP_Companion_s5050.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5050_Giant/BP_s5050_Giant.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin",
+      "atlas": "/Game/_Zenith/Characters/s5060_Assassin/s5060_Assassin.s5060_Assassin-atlas",
+      "page": "s5060_Assassin.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        512
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5060_Assassin/BP_Companion_s5060.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5060_Assassin/BP_s5060_Assassin.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer",
+      "atlas": "/Game/_Zenith/Characters/s5070_Killer/s5070_Killer.s5070_Killer-atlas",
+      "page": "s5070_Killer.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        512
+      ],
+      "atlas_size": [
+        2048,
+        1024
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5070_Killer/BP_Companion_s5070.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5070_Killer/BP_s5070_Killer.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist",
+      "atlas": "/Game/_Zenith/Characters/s5080_Alchemist/s5080_Alchemist.s5080_Alchemist-atlas",
+      "page": "s5080_Alchemist.png",
+      "page_index": 1,
+      "png": [
+        1024,
+        1024
+      ],
+      "atlas_size": [
+        2048,
+        2048
+      ],
+      "action": "waifu2x_2x",
+      "player_spine_table_rows": [],
+      "spirit_blueprint_references": [
+        "EnderLilies/Content/_Zenith/Characters/s5080_Alchemist/BP_Companion_s5080.uasset",
+        "EnderLilies/Content/_Zenith/Characters/s5080_Alchemist/BP_s5080_Alchemist.uasset"
+      ],
+      "role": "active-summon",
+      "companion": true
+    }
+  ]
+}

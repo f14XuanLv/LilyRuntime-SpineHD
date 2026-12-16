@@ -1,0 +1,63 @@
+{
+  "zip_sha256": "af452387368c0f36f5238f5f51dccd2753c3fe067e09b7a309f927f675bae921",
+  "events": [
+    "select-save-0",
+    "return-to-title",
+    "select-save-1"
+  ],
+  "exit_code": 0,
+  "cycles": [
+    {
+      "scene": "map=map_church_12 skill=s5000 equipped=true",
+      "objects_checked": 34,
+      "samples": [
+        {
+          "frame": 181,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 189,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 197,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 205,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        }
+      ]
+    },
+    {
+      "scene": "map=map_church_12 skill=s5000 equipped=true",
+      "objects_checked": 34,
+      "samples": [
+        {
+          "frame": 181,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 189,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 197,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        },
+        {
+          "frame": 205,
+          "p0001_Lily": "2048x512",
+          "s5000_Unknown": "2048x2048"
+        }
+      ]
+    }
+  ]
+}

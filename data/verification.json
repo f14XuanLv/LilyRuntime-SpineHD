@@ -1,0 +1,517 @@
+{
+  "el_steam_build": "8834157",
+  "sha256": "af452387368c0f36f5238f5f51dccd2753c3fe067e09b7a309f927f675bae921",
+  "files_sha256": {
+    "~mods/LilyRuntime_SpineHD_0_P.pak": "75e7144577253917f6da7312ef5e585b12fb728226a22b0938323751a6b555cd",
+    "~mods/LilyRuntime_SpineHD_0_P.ucas": "46264c56df4f6bc7e592949420c5a4b5ab11e72d1e25d30f592893f28463eca2",
+    "~mods/LilyRuntime_SpineHD_0_P.utoc": "b18194c6aa61dd62f681d714cda4257eb0e85dd34ffb2e9e25bd151fd9997213"
+  },
+  "archive": "LilyRuntime-SpineHD-2x.zip",
+  "bytes": 15932076,
+  "pages": [
+    {
+      "texture": "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 2.12814,
+      "alpha_mae": 0.57273,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.49047,
+      "dds_sha256": "05bfee06ae663cd90c347e8312b4a40b392d209d4335a41dc5528710cbd8db25"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0002_Lily/Textures/p0002_Lily.p0002_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 2.16486,
+      "alpha_mae": 0.58538,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.46629,
+      "dds_sha256": "2d13f94e1e230d9fe988610e415ae9c06b4212f59c17b77674bbba9bd9ed2427"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0003_Lily/Textures/p0003_Lily.p0003_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 2.24846,
+      "alpha_mae": 0.6169,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.46587,
+      "dds_sha256": "5b0fa449fbdfd61685f03775b08ebfa5d164e5bdea17a19b22790603de8ee630"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0004_Lily/Textures/p0004_Lily.p0004_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 2.22325,
+      "alpha_mae": 0.66183,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.43439,
+      "dds_sha256": "fbdb705e5f774da2380a6bb4261298f5682aa7db63e54f58c14cf37a3fdbfa67"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0005_Lily/Textures/p0005_Lily.p0005_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 2.2022,
+      "alpha_mae": 0.73238,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.39765,
+      "dds_sha256": "71878ac676cec6c19768d76427823eed47639db2bae1f5cdea3317c2ae7b89ff"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/p0006_Lily/Textures/p0006_Lily.p0006_Lily",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.96031,
+      "alpha_mae": 0.74779,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.31955,
+      "dds_sha256": "ed38f57044add0dc7b718fab951f75974bec72d6988d0d5356649b64227c1dc8"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight",
+      "source": [
+        1024,
+        512
+      ],
+      "cooked": [
+        2048,
+        1024
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.72332,
+      "alpha_mae": 0.32683,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.24353,
+      "dds_sha256": "4a9bb0c9b47580b2112de657d0c202a69a23e0ecd0c30cb126bb8cf5ff59d650"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier",
+      "source": [
+        1024,
+        512
+      ],
+      "cooked": [
+        2048,
+        1024
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.91054,
+      "alpha_mae": 0.20384,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.29544,
+      "dds_sha256": "3b2e97fe3ed642c7a2f2b5cae62ee90b3ed2311d7e739a91d9a3e554499a7b71"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.62736,
+      "alpha_mae": 0.22953,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.21904,
+      "dds_sha256": "df15d65d05724ac144ef59356e4dd533b4d4461f7b6318fd79df0da862473557"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad",
+      "source": [
+        1024,
+        256
+      ],
+      "cooked": [
+        2048,
+        512
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.89037,
+      "alpha_mae": 0.54345,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.31238,
+      "dds_sha256": "8da0169a6902e3343d42bf1f7bee19eee98502af01a32edeea877b7822fffa7a"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.69197,
+      "alpha_mae": 0.33517,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.24773,
+      "dds_sha256": "eb8f841fbfaf99037503830710a7140935570aa03cb420aa686d11076b9bbf56"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog",
+      "source": [
+        256,
+        1024
+      ],
+      "cooked": [
+        512,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.55744,
+      "alpha_mae": 0.38929,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.20187,
+      "dds_sha256": "e3f86c29eadb8d4f13bec8bc9eed6f7310af8d45377cfac936a65a12e0fc8faa"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.64804,
+      "alpha_mae": 0.29239,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.24694,
+      "dds_sha256": "0f6b5c1a4a11a7d432ac617acc4750c673075b45b75c2029f5d5093b3cde7af2"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.42758,
+      "alpha_mae": 0.23885,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.15847,
+      "dds_sha256": "326093a8a4a038b4856422dd658a09591535e5fdafe5749fdb2750a0ba23dfcc"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2",
+      "source": [
+        128,
+        1024
+      ],
+      "cooked": [
+        256,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.6384,
+      "alpha_mae": 0.24486,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.16585,
+      "dds_sha256": "fae078f1ab781babff04a0d8f929f5e1e1ec4e7b48a20e3aaa5f7979042607d9"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus",
+      "source": [
+        512,
+        1024
+      ],
+      "cooked": [
+        1024,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.57785,
+      "alpha_mae": 0.28029,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.18151,
+      "dds_sha256": "2dcebc10e80ba7d5b880094a31b5c2dea658bc6819010b24becc421478f3e9be"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake",
+      "source": [
+        256,
+        1024
+      ],
+      "cooked": [
+        512,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.81869,
+      "alpha_mae": 0.49227,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.28543,
+      "dds_sha256": "da0aaf6b4dfb02ba5ee9ee34479f9605126f1aec339e8685b466e9d06934d834"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.68413,
+      "alpha_mae": 0.24244,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.24117,
+      "dds_sha256": "313f32cbf7eb8966292a4019bd74b62dc9226ba3a0e04f9dc1e478e21612d1f3"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior",
+      "source": [
+        1024,
+        512
+      ],
+      "cooked": [
+        2048,
+        1024
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.78608,
+      "alpha_mae": 0.25785,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.2406,
+      "dds_sha256": "d024ebade61bd4ed579f5b98a3919cd17695bdb4189700f00c789926ba91e74c"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.58477,
+      "alpha_mae": 0.18457,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.24842,
+      "dds_sha256": "9b9c2a4a4a6e7887614bd57b8010b53abd832e24d5516cb40e9a53906c1f467a"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.83893,
+      "alpha_mae": 0.30788,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.27699,
+      "dds_sha256": "0e3a6545ae5f8bbdf07ebe958eca76e5fa80c6d5f7fd9a604a3042c13cd9ecb0"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.88625,
+      "alpha_mae": 0.18444,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.33265,
+      "dds_sha256": "f3891119593aa947bdca373ba1cce11660c6a5945eb0dbda1f2ba7bc60d94b6a"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.75674,
+      "alpha_mae": 0.16682,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.22962,
+      "dds_sha256": "e5ff4296895cb4c2315b6bbeda45ce818f5f6f22d346ab12932880ad06dab156"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.56324,
+      "alpha_mae": 0.30363,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.17969,
+      "dds_sha256": "937afb81d5d7a7dd181f6244ac616fe851f9be8f2e71a62a5bf6f5fa6e3cee6e"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.60717,
+      "alpha_mae": 0.25553,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.21547,
+      "dds_sha256": "c96993a2153d648f69846cca76fe410912283d27879ba27df191fa526574b0c9"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin",
+      "source": [
+        1024,
+        512
+      ],
+      "cooked": [
+        2048,
+        1024
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.67005,
+      "alpha_mae": 0.27538,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.18299,
+      "dds_sha256": "95571059386fdefd2dcbcf6b8f2ee0f1460894774e11cc54894a4c8db92f73c4"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer",
+      "source": [
+        1024,
+        512
+      ],
+      "cooked": [
+        2048,
+        1024
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.75616,
+      "alpha_mae": 0.39907,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.25509,
+      "dds_sha256": "4a813deeaa94d0c747bc3a034f92e859bf89d2e040349282dbd15d64cb075f1b"
+    },
+    {
+      "texture": "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist",
+      "source": [
+        1024,
+        1024
+      ],
+      "cooked": [
+        2048,
+        2048
+      ],
+      "format": "PF_DXT5",
+      "mips": 1,
+      "opaque_rgb_mae": 1.52924,
+      "alpha_mae": 0.23575,
+      "opaque_coverage_retained": 1.0,
+      "source_rgb_mae_at_1x": 1.18234,
+      "dds_sha256": "5a3513fabc9b00be9ed0563795f4c28e2132ede2e6e7280debb6f3005944397a"
+    }
+  ]
+}

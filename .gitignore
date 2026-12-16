@@ -1,0 +1,15 @@
+/work/
+/Release/
+__pycache__/
+*.pyc
+*.dds
+*.png
+*.uasset
+*.uexp
+*.pak
+*.utoc
+*.ucas
+*.dll
+*.exe
+*.sav
+*.zip

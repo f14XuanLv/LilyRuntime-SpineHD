@@ -1,0 +1,1194 @@
+{
+  "zip_sha256": "af452387368c0f36f5238f5f51dccd2753c3fe067e09b7a309f927f675bae921",
+  "parameter": "SpriteTexture",
+  "stock": {
+    "roster": {
+      "map": "map_church_12",
+      "events": [
+        "map_church_12",
+        "p0001",
+        "p0002",
+        "p0003",
+        "p0004",
+        "p0005",
+        "p0006",
+        "ReplaceSpineData p0006",
+        "s5000",
+        "s5010",
+        "s5020",
+        "s5030",
+        "s5040",
+        "s5050",
+        "s5060",
+        "s5070",
+        "s5080",
+        "s2002",
+        "s2012",
+        "s2022",
+        "s2032",
+        "s2052",
+        "s2072",
+        "s2082",
+        "s2092",
+        "s2102",
+        "s2112",
+        "s2122",
+        "s2132",
+        "s2162",
+        "s2172",
+        "s2182",
+        "s2192",
+        "s2232"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/p0002_Lily/Textures/p0002_Lily.p0002_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/p0003_Lily/Textures/p0003_Lily.p0003_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/p0004_Lily/Textures/p0004_Lily.p0004_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/p0005_Lily/Textures/p0005_Lily.p0005_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/p0006_Lily/Textures/p0006_Lily.p0006_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 70,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown": {
+          "actor": "BP_s5000_Unknown_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5010_YoungerSister/Textures/s5010_Younger_Sister.s5010_Younger_Sister": {
+          "actor": "BP_s5010_YoungerSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_s5020_OlderSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader": {
+          "actor": "BP_s5030_Leader_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch": {
+          "actor": "BP_s5040_Witch_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant": {
+          "actor": "BP_s5050_Giant_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin": {
+          "actor": "BP_s5060_Assassin_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer": {
+          "actor": "BP_s5070_Killer_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist": {
+          "actor": "BP_s5080_Alchemist_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight": {
+          "actor": "BP_s2002_Knight_C",
+          "role": "active-summon",
+          "frame": 47,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2012_Slime/Textures/s2012_Slime.s2012_slime": {
+          "actor": "BP_s2012_Slime_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier": {
+          "actor": "BP_s2022_Soldier_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight": {
+          "actor": "BP_s2032_BigKnight_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad": {
+          "actor": "BP_s2052_Toad_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic": {
+          "actor": "BP_s2072_Mimic_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog": {
+          "actor": "BP_s2082_Dog_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 256,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest": {
+          "actor": "BP_s2092_Priest_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2102_Crow/Textures/s2102_Crow.s2102_Crow": {
+          "actor": "BP_s2102_Crow_LV2_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork": {
+          "actor": "BP_s2112_Ork_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2": {
+          "actor": "BP_s2112_Ork_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 1,
+          "width": 128,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus": {
+          "actor": "BP_s2122_Fungus_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 512,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake": {
+          "actor": "BP_s2132_Mandrake_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 256,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider": {
+          "actor": "BP_s2162_Spider_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior": {
+          "actor": "BP_s2172_Inferior_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow": {
+          "actor": "BP_s2182_Shadow_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2192_Gargoyle/Textures/s2192_Gargoyle.s2192_Gargoyle": {
+          "actor": "BP_s2192_Gargoyle_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2232_Dragon/Textures/s2232_Dragon.s2232_Dragon": {
+          "actor": "BP_s2232_Dragon_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        }
+      }
+    },
+    "companion": {
+      "map": "map_church_12",
+      "events": [
+        "map_church_12",
+        "s5000",
+        "s5010",
+        "s5020",
+        "s5030",
+        "s5040",
+        "s5050",
+        "s5060",
+        "s5070",
+        "s5080",
+        "s2002",
+        "s2012",
+        "s2022",
+        "s2032",
+        "s2052",
+        "s2072",
+        "s2082",
+        "s2092",
+        "s2102",
+        "s2112",
+        "s2122",
+        "s2132",
+        "s2162",
+        "s2172",
+        "s2182",
+        "s2192",
+        "s2232"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown": {
+          "actor": "BP_Companion_s5000_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5010_YoungerSister/Textures/s5010_Younger_Sister.s5010_Younger_Sister": {
+          "actor": "BP_Companion_s5010_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_Companion_s5020_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader": {
+          "actor": "BP_Companion_s5030_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch": {
+          "actor": "BP_Companion_s5040_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant": {
+          "actor": "BP_Companion_s5050_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin": {
+          "actor": "BP_Companion_s5060_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer": {
+          "actor": "BP_Companion_s5070_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist": {
+          "actor": "BP_Companion_s5080_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight": {
+          "actor": "BP_Companion_s2002_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2012_Slime/Textures/s2012_Slime.s2012_slime": {
+          "actor": "BP_Companion_s2012_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier": {
+          "actor": "BP_Companion_s2022_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight": {
+          "actor": "BP_Companion_s2032_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad": {
+          "actor": "BP_Companion_s2052_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic": {
+          "actor": "BP_Companion_s2072_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog": {
+          "actor": "BP_Companion_s2082_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 256,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest": {
+          "actor": "BP_Companion_s2092_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2102_Crow/Textures/s2102_Crow.s2102_Crow": {
+          "actor": "BP_Companion_s2102_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork": {
+          "actor": "BP_Companion_s2112_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2": {
+          "actor": "BP_Companion_s2112_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 1,
+          "width": 128,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus": {
+          "actor": "BP_Companion_s2122_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 512,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake": {
+          "actor": "BP_Companion_s2132_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 256,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider": {
+          "actor": "BP_Companion_s2162_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior": {
+          "actor": "BP_Companion_s2172_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow": {
+          "actor": "BP_Companion_s2182_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2192_Gargoyle/Textures/s2192_Gargoyle.s2192_Gargoyle": {
+          "actor": "BP_Companion_s2192_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2232_Dragon/Textures/s2232_Dragon.s2232_Dragon": {
+          "actor": "BP_Companion_s2232_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        }
+      }
+    },
+    "special": {
+      "map": "map_church_08",
+      "events": [
+        "map_church_08",
+        "p0001",
+        "s5020",
+        "MP before 100",
+        "BlueprintGeneratedClass /Game/_Zenith/Gameplay/CommandActions/Player/CA_LookUp.CA_LookUp_C MP 100",
+        "BlueprintGeneratedClass /Game/_Zenith/Gameplay/CommandActions/Summon/s5020_OlderSister/LV3/CACS_s5020_Combo_LV3.CACS_s5020_Combo_LV3_C MP 0",
+        "MP after 0"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 1024,
+          "height": 256
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_s5020_OlderSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5021_OlderSister/Textures/s5021_Old_Sister.s5021_Old_Sister": {
+          "actor": "AbilityHitbox_s5021_attack_SP_Lv1_C",
+          "role": "launched-ability",
+          "frame": 50,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        }
+      }
+    }
+  },
+  "hd": {
+    "roster": {
+      "map": "map_church_12",
+      "events": [
+        "map_church_12",
+        "p0001",
+        "p0002",
+        "p0003",
+        "p0004",
+        "p0005",
+        "p0006",
+        "ReplaceSpineData p0006",
+        "s5000",
+        "s5010",
+        "s5020",
+        "s5030",
+        "s5040",
+        "s5050",
+        "s5060",
+        "s5070",
+        "s5080",
+        "s2002",
+        "s2012",
+        "s2022",
+        "s2032",
+        "s2052",
+        "s2072",
+        "s2082",
+        "s2092",
+        "s2102",
+        "s2112",
+        "s2122",
+        "s2132",
+        "s2162",
+        "s2172",
+        "s2182",
+        "s2192",
+        "s2232"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/p0002_Lily/Textures/p0002_Lily.p0002_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/p0003_Lily/Textures/p0003_Lily.p0003_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/p0004_Lily/Textures/p0004_Lily.p0004_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/p0005_Lily/Textures/p0005_Lily.p0005_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/p0006_Lily/Textures/p0006_Lily.p0006_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 70,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown": {
+          "actor": "BP_s5000_Unknown_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5010_YoungerSister/Textures/s5010_Younger_Sister.s5010_Younger_Sister": {
+          "actor": "BP_s5010_YoungerSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_s5020_OlderSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader": {
+          "actor": "BP_s5030_Leader_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch": {
+          "actor": "BP_s5040_Witch_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant": {
+          "actor": "BP_s5050_Giant_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin": {
+          "actor": "BP_s5060_Assassin_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer": {
+          "actor": "BP_s5070_Killer_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist": {
+          "actor": "BP_s5080_Alchemist_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight": {
+          "actor": "BP_s2002_Knight_C",
+          "role": "active-summon",
+          "frame": 47,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2012_Slime/Textures/s2012_Slime.s2012_slime": {
+          "actor": "BP_s2012_Slime_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier": {
+          "actor": "BP_s2022_Soldier_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight": {
+          "actor": "BP_s2032_BigKnight_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad": {
+          "actor": "BP_s2052_Toad_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic": {
+          "actor": "BP_s2072_Mimic_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog": {
+          "actor": "BP_s2082_Dog_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 512,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest": {
+          "actor": "BP_s2092_Priest_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2102_Crow/Textures/s2102_Crow.s2102_Crow": {
+          "actor": "BP_s2102_Crow_LV2_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork": {
+          "actor": "BP_s2112_Ork_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2": {
+          "actor": "BP_s2112_Ork_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 1,
+          "width": 256,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus": {
+          "actor": "BP_s2122_Fungus_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake": {
+          "actor": "BP_s2132_Mandrake_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 512,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider": {
+          "actor": "BP_s2162_Spider_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior": {
+          "actor": "BP_s2172_Inferior_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow": {
+          "actor": "BP_s2182_Shadow_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2192_Gargoyle/Textures/s2192_Gargoyle.s2192_Gargoyle": {
+          "actor": "BP_s2192_Gargoyle_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2232_Dragon/Textures/s2232_Dragon.s2232_Dragon": {
+          "actor": "BP_s2232_Dragon_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        }
+      }
+    },
+    "companion": {
+      "map": "map_church_12",
+      "events": [
+        "map_church_12",
+        "s5000",
+        "s5010",
+        "s5020",
+        "s5030",
+        "s5040",
+        "s5050",
+        "s5060",
+        "s5070",
+        "s5080",
+        "s2002",
+        "s2012",
+        "s2022",
+        "s2032",
+        "s2052",
+        "s2072",
+        "s2082",
+        "s2092",
+        "s2102",
+        "s2112",
+        "s2122",
+        "s2132",
+        "s2162",
+        "s2172",
+        "s2182",
+        "s2192",
+        "s2232"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/s5000_Unknown/Textures/s5000_Unknown.s5000_Unknown": {
+          "actor": "BP_Companion_s5000_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5010_YoungerSister/Textures/s5010_Younger_Sister.s5010_Younger_Sister": {
+          "actor": "BP_Companion_s5010_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_Companion_s5020_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5030_Leader/Textures/s5030_Leader.s5030_Leader": {
+          "actor": "BP_Companion_s5030_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5040_Witch/Textures/s5040_Witch.s5040_Witch": {
+          "actor": "BP_Companion_s5040_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5050_Giant/Textures/s5050_Giant.s5050_Giant": {
+          "actor": "BP_Companion_s5050_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5060_Assassin/Textures/s5060_Assassin.s5060_Assassin": {
+          "actor": "BP_Companion_s5060_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5070_Killer/Textures/s5070_Killer.s5070_Killer": {
+          "actor": "BP_Companion_s5070_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s5080_Alchemist/Textures/s5080_Alchemist.s5080_Alchemist": {
+          "actor": "BP_Companion_s5080_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2002_Knight/Textures/s2002_Knight.s2002_Knight": {
+          "actor": "BP_Companion_s2002_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2012_Slime/Textures/s2012_Slime.s2012_slime": {
+          "actor": "BP_Companion_s2012_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2022_Soldier/Textures/s2022_Soldier.s2022_Soldier": {
+          "actor": "BP_Companion_s2022_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2032_BigKnight/Textures/s2032_Big_Knight.s2032_Big_Knight": {
+          "actor": "BP_Companion_s2032_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2052_Toad/Textures/s2052_Toad.s2052_Toad": {
+          "actor": "BP_Companion_s2052_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s2072_Mimic/Textures/s2072_Mimic.s2072_Mimic": {
+          "actor": "BP_Companion_s2072_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2082_Dog/Textures/s2082_Dog.s2082_Dog": {
+          "actor": "BP_Companion_s2082_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 512,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2092_Priest/Textures/s2092_Priest.s2092_Priest": {
+          "actor": "BP_Companion_s2092_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2102_Crow/Textures/s2102_Crow.s2102_Crow": {
+          "actor": "BP_Companion_s2102_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork.s2112_Ork": {
+          "actor": "BP_Companion_s2112_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2112_Ork/Textures/s2112_Ork2.s2112_Ork2": {
+          "actor": "BP_Companion_s2112_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 1,
+          "width": 256,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2122_Fungus/Textures/s2122_Fungus.s2122_Fungus": {
+          "actor": "BP_Companion_s2122_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2132_Mandrake/Textures/s2132_Mandrake.s2132_Mandrake": {
+          "actor": "BP_Companion_s2132_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 512,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2162_Spider/Textures/s2162_Spider.s2162_Spider": {
+          "actor": "BP_Companion_s2162_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2172_Inferior/Textures/s2172_Inferior.s2172_Inferior": {
+          "actor": "BP_Companion_s2172_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 1024
+        },
+        "/Game/_Zenith/Characters/s2182_Shadow/Textures/s2182_Shadow.s2182_Shadow": {
+          "actor": "BP_Companion_s2182_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2192_Gargoyle/Textures/s2192_Gargoyle.s2192_Gargoyle": {
+          "actor": "BP_Companion_s2192_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s2232_Dragon/Textures/s2232_Dragon.s2232_Dragon": {
+          "actor": "BP_Companion_s2232_C",
+          "role": "equipped-companion",
+          "frame": 26,
+          "slot": 0,
+          "width": 1024,
+          "height": 2048
+        }
+      }
+    },
+    "special": {
+      "map": "map_church_08",
+      "events": [
+        "map_church_08",
+        "p0001",
+        "s5020",
+        "MP before 100",
+        "BlueprintGeneratedClass /Game/_Zenith/Gameplay/CommandActions/Player/CA_LookUp.CA_LookUp_C MP 100",
+        "BlueprintGeneratedClass /Game/_Zenith/Gameplay/CommandActions/Summon/s5020_OlderSister/LV3/CACS_s5020_Combo_LV3.CACS_s5020_Combo_LV3_C MP 0",
+        "MP after 0"
+      ],
+      "samples": {
+        "/Game/_Zenith/Characters/p0001_Lily/Textures/p0001_Lily.p0001_Lily": {
+          "actor": "BP_p0000_Lily_C",
+          "role": "player",
+          "frame": 40,
+          "slot": 0,
+          "width": 2048,
+          "height": 512
+        },
+        "/Game/_Zenith/Characters/s5020_OlderSister/Textures/s5020_Old_Sister.s5020_Old_Sister": {
+          "actor": "BP_s5020_OlderSister_C",
+          "role": "active-summon",
+          "frame": 39,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        },
+        "/Game/_Zenith/Characters/s5021_OlderSister/Textures/s5021_Old_Sister.s5021_Old_Sister": {
+          "actor": "AbilityHitbox_s5021_attack_SP_Lv1_C",
+          "role": "launched-ability",
+          "frame": 50,
+          "slot": 0,
+          "width": 2048,
+          "height": 2048
+        }
+      }
+    }
+  }
+}
